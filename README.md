@@ -1,6 +1,3 @@
-cd ~/ai-journey/airsense
-
-cat > README.md << 'EOF'
 # 🌫️ AirSense Hyderabad
 
 **Can machine learning beat "tomorrow will be like today" at forecasting Hyderabad's air pollution?**
@@ -161,6 +158,4 @@ Python, pandas, NumPy, scikit-learn, LightGBM, SHAP, matplotlib, seaborn, Gradio
 
 ---
 Built by [Sindhu](https://github.com/Sindhu0012) · [LinkedIn](https://linkedin.com/in/adepu-sindhu-sree-88bb44331)
-EOF
 
-head -5 README.md
